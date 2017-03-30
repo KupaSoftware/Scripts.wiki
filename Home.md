@@ -5,3 +5,7 @@ Wanna know what we are doing here? It's simple, here are our main targets:
 * Add items like weapons, armors, and more [In progres]
 * Make package an give it to you gamers
 
+[UWAGA!!!] Na tej wiki znajdują się SPOJERY ujawniające dużą część moda. Jeśli nie chcesz sobie psuć zabawy, opuść tę stronę!
+
+[WARNING!!!!] This wiki contains massive SPOILERS uncovering big part of the mod. If you don't want to spoil the fun, leave this site now!
+
