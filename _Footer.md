@@ -1,2 +1,2 @@
 ***
-Copyright (c) 2017 KupaSoftware All Rights Reserved
+Copyright © 2019 KupaSoftware™ All Rights Reserved
