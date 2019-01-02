@@ -11,3 +11,6 @@
 -------------
 ### [Easter-eggi](https://github.com/KupaSoftware/Scripts/wiki/Easter-eggi)
 * [Dark Archon](https://github.com/KupaSoftware/Scripts/wiki/Dark-Archon)
+-------------
+### Narzędzia deweloperskie
+* [Sakwa deva](https://github.com/KupaSoftware/Scripts/wiki/Sakwa-Deva)
