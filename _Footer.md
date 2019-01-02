@@ -1,5 +1,4 @@
-**Copyright © 2019 KupaSoftware **
-**All Rights Reserved**
+**© 2019 KupaSoftware**
 
 ------------
 For any queries contact: kupasoftware@gmail.com
