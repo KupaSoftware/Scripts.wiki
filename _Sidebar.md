@@ -1,0 +1,13 @@
+## Strony
+
+### Fabuła
+* [Podstawowa fabuła](https://github.com/KupaSoftware/Scripts/wiki/Podstawowa-fabu%C5%82a)
+-------------
+### Postaci
+* 
+-------------
+### Lokacje
+* 
+-------------
+### [Easter-eggi](https://github.com/KupaSoftware/Scripts/wiki/Easter-eggi)
+* [Dark Archon](https://github.com/KupaSoftware/Scripts/wiki/Dark-Archon)
