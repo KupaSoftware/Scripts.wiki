@@ -1,1 +1,3 @@
-a
+**Q_1** “_Wybuchowa mikstura zdrowia_”: Po tym, jak zagadamy do Constantina o uleczenie, a on nam odpowie, że “to tylko draśnięcie”, możemy spróbować zagadać jeszcze raz. Wtedy alchemik zmieni zdanie i da nam swój nowy wynalazek: “Wybuchową miksturę zdrowia (nazwa subject to change)” z poleceniem przetestowania jej i niezwłocznego przedstawienia rezultatów. Gdy już odkryjemy, że mikstura robi więcej złego niż dobrego, wracamy do alchemika po doświadczenie i 100 sztuk złota.
+
+**Q_2** _Menelaos_: Spotykamy go w jednej z ciemnych uliczek miasta. Jest on sfrustrowany życiem i nie chce z nami rozmawiać. Po tym jak damy mu piwo mówi, że nie będzie pił alkoholu, który "za darmo rozdają". Musimy mu więc podarować specjalny trunek, którym jest
