@@ -11,7 +11,7 @@
 -------------
 ### Questy
 * Główne
-* Poboczne
+* [Poboczne](https://github.com/KupaSoftware/Scripts/wiki/Questy-poboczne)
 -------------
 ### [Easter-eggi](https://github.com/KupaSoftware/Scripts/wiki/Easter-eggi)
 * [Dark Archon](https://github.com/KupaSoftware/Scripts/wiki/Dark-Archon)
